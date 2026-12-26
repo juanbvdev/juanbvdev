@@ -30,9 +30,11 @@ Git · GitHub · Vite · VS Code
 
 ### Surf School Management System — Primeira Onda OPS
 
-Operational management platform developed for a real surf school.
+**Stable v1.0.0 — in production.** Operational management platform developed for a real surf school.
 
-The system centralizes processes that were previously handled manually, including student management, plans, team access, scheduling and role-based permissions.
+The system centralizes scheduling, student and family management, packages and credits, financial tracking, instructor payouts, board storage and a mobile-first Student Portal.
+
+Built with transactional business rules, role-based access, automated tests, encrypted backups and controlled production releases.
 
 **Stack:** React · TypeScript · Supabase · PostgreSQL · Tailwind CSS
 
