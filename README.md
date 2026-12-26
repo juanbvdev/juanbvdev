@@ -28,17 +28,17 @@ Git · GitHub · Vite · VS Code
 
 ## Featured project
 
-### Surf School Management System — Primeira Onda OPS
+### [Primeira Onda OPS](https://github.com/juanbvdev/primeira-onda-ops-portfolio) · Surf school management
 
-**Stable v1.0.0 — in production.** Operational management platform developed for a real surf school.
+I built and shipped a mobile-first system for a surf school in southern Brazil. A single lesson connects a family's booking, the instructor's schedule, package credits and the school's financial records.
 
-The system centralizes scheduling, student and family management, packages and credits, financial tracking, instructor payouts, board storage and a mobile-first Student Portal.
+[![Primeira Onda OPS showing an 8:30 lesson across instructor, staff and family screens with fictional data](https://raw.githubusercontent.com/juanbvdev/primeira-onda-ops-portfolio/main/assets/cover.png)](https://github.com/juanbvdev/primeira-onda-ops-portfolio)
 
-Built with transactional business rules, role-based access, automated tests, encrypted backups and controlled production releases.
+**v1.0.0 in production** · React · TypeScript · Tailwind CSS · Supabase · PostgreSQL
 
-**Stack:** React · TypeScript · Supabase · PostgreSQL · Tailwind CSS
+One design challenge was letting staff undo a lesson completed by mistake. A transaction checks later activity before reversing eligible credits, charges and instructor earnings together.
 
-[→ View the full case study](https://github.com/juanbvdev/primeira-onda-ops-portfolio)
+[Read the case study](https://github.com/juanbvdev/primeira-onda-ops-portfolio) · [Conheça o projeto em português](https://github.com/juanbvdev/primeira-onda-ops-portfolio/blob/main/README.pt-BR.md)
 
 ## Current focus
 
